@@ -1,16 +1,29 @@
-## Hi there 👋
+# Ubaid Ur Rehman
 
-<!--
-**Ubaid-max-code/Ubaid-max-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering student at Inderprastha Engineering College and
+BSc Data Science student at IIT Madras.
 
-Here are some ideas to get you started:
+I'm currently focused on Machine Learning, Data Science, and building a strong
+foundation in Data Structures & Algorithms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+
+Python · Java · C · SQL · JavaScript  
+Flask · Vue.js · SQLite · Git · Linux  
+NumPy · Pandas · Scikit-learn
+
+### Projects
+
+**ParkIQ** — Vehicle Parking Management Application  
+[View on GitHub](https://github.com/Ubaid-max-code/ParkIQ)
+
+**Trekking Management Application** — Full-stack trekking management system  
+[View on GitHub](https://github.com/Ubaid-max-code/trekking-management-application)
+
+### Currently learning
+
+Machine Learning · DSA · Mathematics for Machine Learning
+
+---
+
+[Portfolio](#) · [LinkedIn](#) · [LeetCode](#)
