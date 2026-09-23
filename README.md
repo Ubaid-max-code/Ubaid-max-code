@@ -1,7 +1,6 @@
 # Ubaid Ur Rehman
 
-Computer Science Engineering student at Inderprastha Engineering College and
-BSc Data Science student at IIT Madras.
+Computer Science Engineering student at Inderprastha Engineering College
 
 I'm currently focused on Machine Learning, Data Science, and building a strong
 foundation in Data Structures & Algorithms.
